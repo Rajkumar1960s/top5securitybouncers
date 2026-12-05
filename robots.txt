@@ -1,0 +1,6 @@
+# Top 5 Security and Bouncer Services - Robots Policy
+# Every page on this website is open for search engine indexing.
+User-agent: *
+Allow: /
+
+Sitemap: https://top5securitybouncers.com/sitemap.xml
